@@ -6,27 +6,25 @@ MSurface is a parametric surface modeling plug-in for Autodesk Maya, developed a
 
 | Platform and version | Qualified Maya versions | Download |
 |---|---|---|
-| Windows x64 · 3.0.0b1 | 2025.3.3, 2026.3.3, 2027.3 | [Windows ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v3.0.0b1/MSurface-3.0.0b1-Windows.zip) |
+| Windows x64 · 3.0.0b2 | 2025.3.3, 2026.3.3, 2027.3 | [Windows ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v3.0.0b2/MSurface-3.0.0b2-Windows.zip) |
 | macOS Apple Silicon · 2.9.0b2 | 2025.3.2, 2026.3.2 | [macOS ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v2.9.0b2/MSurface-2.9.0b2-macOS-arm64.zip) |
 
 GitHub’s automatically generated Source code archives contain only documentation.
 
-## Windows x64 · 3.0.0b1
+## Windows x64 · 3.0.0b2
 
-- Size: 23,048,302 bytes
-- SHA-256: `d617d4baa21042c2adc32e6d8c90fa5fa32b2aa774299f3eef330b8cfbfe9506`
+- Size: 23,085,335 bytes
+- SHA-256: `82b29b9b4c64f1bca2ceb979f6ddfab617c6973cc35d969359e1b81fd474b77e`
 
 Compare the downloaded ZIP's SHA-256. Save work and close Maya. Remove earlier MSurface betas for each Maya version being upgraded using their original uninstaller. Extract the entire ZIP, run `Install.cmd`, and review the included terms. Open Maya and check **MSurface → About MSurface**. To repair, run `Install.cmd` again. To remove, close Maya and run `Uninstall.cmd`.
 
-The 30-day evaluation starts on first activation. Repair and reinstall retain the expiry date. See the [full release notes](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b1).
+The 30-day evaluation starts on first activation. Repair and reinstall retain the expiry date. See the [full release notes](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b2).
 
 ### What’s new on Windows
 
-- Square and Regular Fill, surface fairing in supported cases, and viewport controls for inspecting seam continuity.
-- Live edits check existing contacts in supported multipatch networks, including tested cases where trimming shortens contact boundaries.
-- Supported Body splits preserve Live contacts on both sides of a crossing blend. Welded OBJ and FBX export checks shared cut boundaries and rejects inconsistent topology.
-
-Inspect the intended side and continuity in the preview after trims or source-curve edits. Dense fairing and reflection updates can take longer. A requested grade can be unattainable, and ambiguous or unsupported splits may be rejected. Use copies when opening scenes from earlier releases. Scenes using older, pre-allocation Type IDs require migration with the matching earlier plug-in.
+- Adaptive Surface Align adjusts cross-edge speed on variable-width patches. The tested cases improved G1 and G2 continuity at supported contacts.
+- Geometry checks improve stability in tested workflows, detect local surface folds and reject degenerate cases. Rational surface and curve evaluation was improved in the tested cases.
+- Closed Split export avoids collapsed faces caused by rounding on straight projected boundaries. Inspect the result after trims or edits to source curves.
 
 ## macOS Apple Silicon · 2.9.0b2
 
@@ -58,5 +56,6 @@ For **Repair** or **Uninstall**, drag the same installer onto an empty viewport,
 
 ## Previous Windows releases
 
+- [MSurface 3.0.0b1](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b1)
 - [MSurface 2.9.0b2](https://github.com/ytsejam/MSurface-Releases/releases/tag/v2.9.0b2)
 - [MSurface 2.9.0b1](https://github.com/ytsejam/MSurface-Releases/releases/tag/v2.9.0b1)
