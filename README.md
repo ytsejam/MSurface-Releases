@@ -6,25 +6,26 @@ MSurface is a parametric surface modeling plug-in for Autodesk Maya, developed a
 
 | Platform and version | Qualified Maya versions | Download |
 |---|---|---|
-| Windows x64 · 3.0.0b2 | 2025.3.3, 2026.3.3, 2027.3 | [Windows ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v3.0.0b2/MSurface-3.0.0b2-Windows.zip) |
+| Windows x64 · 3.0.0b3 | 2025.3.3, 2026.3.3, 2027.3 | [Windows ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v3.0.0b3/MSurface-3.0.0b3-Windows.zip) |
 | macOS Apple Silicon · 2.9.0b2 | 2025.3.2, 2026.3.2 | [macOS ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v2.9.0b2/MSurface-2.9.0b2-macOS-arm64.zip) |
 
 GitHub’s automatically generated Source code archives contain only documentation.
 
-## Windows x64 · 3.0.0b2
+## Windows x64 · 3.0.0b3
 
-- Size: 23,085,335 bytes
-- SHA-256: `82b29b9b4c64f1bca2ceb979f6ddfab617c6973cc35d969359e1b81fd474b77e`
+- Size: 23,015,517 bytes
+- SHA-256: `469b0414bf57e022d44ce33f66f784fca2560f7d121b29db397e08d3c4097a56`
 
 Compare the downloaded ZIP's SHA-256. Save work and close Maya. Remove earlier MSurface betas for each Maya version being upgraded using their original uninstaller. Extract the entire ZIP, run `Install.cmd`, and review the included terms. Open Maya and check **MSurface → About MSurface**. To repair, run `Install.cmd` again. To remove, close Maya and run `Uninstall.cmd`.
 
-The 30-day evaluation starts on first activation. Repair and reinstall retain the expiry date. See the [full release notes](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b2).
+The 30-day evaluation starts on first activation. Repair and reinstall retain the expiry date. See the [full release notes](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b3).
 
 ### What’s new on Windows
 
-- Adaptive Surface Align adjusts cross-edge speed on variable-width patches. The tested cases improved G1 and G2 continuity at supported contacts.
-- Geometry checks improve stability in tested workflows, detect local surface folds and reject degenerate cases. Rational surface and curve evaluation was improved in the tested cases.
-- Closed Split export avoids collapsed faces caused by rounding on straight projected boundaries. Inspect the result after trims or edits to source curves.
+- Fixed a native viewport crash in the compiled plug-in when placing curve control points. Discarded drag gestures no longer alter previously accepted points.
+- Fixed control-net sizing in the compiled Regular Fill and Surface Fairing tools.
+- Reduced repeated calculations in Live Align chains when protected edge data and the validated surface solution remain unchanged.
+- Retained the welded OBJ and FBX export fix for closed projected splits.
 
 ## macOS Apple Silicon · 2.9.0b2
 
@@ -56,6 +57,7 @@ For **Repair** or **Uninstall**, drag the same installer onto an empty viewport,
 
 ## Previous Windows releases
 
+- [MSurface 3.0.0b2](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b2)
 - [MSurface 3.0.0b1](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b1)
 - [MSurface 2.9.0b2](https://github.com/ytsejam/MSurface-Releases/releases/tag/v2.9.0b2)
 - [MSurface 2.9.0b1](https://github.com/ytsejam/MSurface-Releases/releases/tag/v2.9.0b1)
