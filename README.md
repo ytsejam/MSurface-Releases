@@ -7,7 +7,7 @@ MSurface is a parametric surface modeling plug-in for Autodesk Maya, developed a
 | Platform and version | Qualified Maya versions | Download |
 |---|---|---|
 | Windows x64 · 3.0.0b3 | 2025.3.3, 2026.3.3, 2027.3 | [Windows ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v3.0.0b3/MSurface-3.0.0b3-Windows.zip) |
-| macOS Apple Silicon · 2.9.0b2 | 2025.3.2, 2026.3.2 | [macOS ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v2.9.0b2/MSurface-2.9.0b2-macOS-arm64.zip) |
+| macOS Apple Silicon · 3.0.0b3 | 2025.3.2, 2026.3.2 | [macOS ZIP](https://github.com/ytsejam/MSurface-Releases/releases/download/v3.0.0b3/MSurface-3.0.0b3-macOS-arm64.zip) |
 
 GitHub’s automatically generated Source code archives contain only documentation.
 
@@ -27,20 +27,24 @@ The 30-day evaluation starts on first activation. Repair and reinstall retain th
 - Reduced repeated calculations in Live Align chains when protected edge data and the validated surface solution remain unchanged.
 - Retained the welded OBJ and FBX export fix for closed projected splits.
 
-## macOS Apple Silicon · 2.9.0b2
+## macOS Apple Silicon · 3.0.0b3
 
 Use Maya 2025 or 2026 running natively on Apple Silicon. Tested with Maya 2025.3.2 and 2026.3.2. The 30-day beta starts on first activation. Reinstalling keeps the original expiry date.
 
-**[Download MSurface 2.9.0b2 for macOS Apple Silicon](https://github.com/ytsejam/MSurface-Releases/releases/download/v2.9.0b2/MSurface-2.9.0b2-macOS-arm64.zip)**
+**[Download MSurface 3.0.0b3 for macOS Apple Silicon](https://github.com/ytsejam/MSurface-Releases/releases/download/v3.0.0b3/MSurface-3.0.0b3-macOS-arm64.zip)**
 
-- File: `MSurface-2.9.0b2-macOS-arm64.zip` (18,164,120 bytes)
-- SHA-256: `a98f317baacdcfb03c9da261f08a08302310b38d31ce72b4e11a4cc17328df0a`
+- File: `MSurface-3.0.0b3-macOS-arm64.zip` (20,347,877 bytes)
+- SHA-256: `6fa695f1b181e3478d81681181e0e4db82778d954583c9a8300d4921c57e2c74`
+
+### Upgrading from 2.9.0b2
+
+Keep the old ZIP and back up your scenes. Use Install_MSurface_290b2.py to uninstall 2.9.0b2 in each applicable profile and restart Maya before installing 3.0.0b3. The new beta has its own 30-day period.
 
 ### Install in Maya
 
 1. Verify the ZIP before opening it. In Terminal, type `shasum -a 256` followed by a space. Drag the ZIP into Terminal and press Return. Stop if the hash differs from the one above.
 2. Double-click the ZIP in Finder. Keep the entire extracted folder together.
-3. Save your work. Open an empty scene in Maya and close other instances of that version. Drag `Install_MSurface_290b2.py` from Finder onto the **Maya viewport**. Review the script prompt and beta terms, then choose **Install** if you agree.
+3. Save your work. Open an empty scene in Maya and close other instances of that version. Drag `Install_MSurface_300b3.py` from Finder onto the **Maya viewport**. Review the script prompt and beta terms, then choose **Install** if you agree.
 4. Restart Maya. Go to **Windows → Settings/Preferences → Plug-in Manager**, find **MSurface.bundle** and check **Loaded**.
 
 ### If Gatekeeper blocks MSurface.bundle
@@ -55,7 +59,11 @@ Once loaded, choose **MSurface → Open MSurface Panel**. Check **MSurface → A
 
 For **Repair** or **Uninstall**, drag the same installer onto an empty viewport, choose the action and restart Maya.
 
-## Previous Windows releases
+### What’s new on macOS
+
+Fixed the reported crash when placing curve points in the Maya viewport. This update also adds live Square patches, improves Regular Fill and continuity checks, and preserves welded borders when exporting closed projected splits.
+
+## Previous releases
 
 - [MSurface 3.0.0b2](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b2)
 - [MSurface 3.0.0b1](https://github.com/ytsejam/MSurface-Releases/releases/tag/v3.0.0b1)
